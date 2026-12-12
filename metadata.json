@@ -1,0 +1,6 @@
+{
+  "name": "BeamX – Smart RCC Beam Designer",
+  "description": "Dynamic IS 456:2000 Reinforced Concrete Beam Analysis, Automatic Sizing, Reinforcement Detailing, Interactive Diagrams, and Engineering PDF Reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
